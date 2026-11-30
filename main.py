@@ -8,7 +8,7 @@ Python standard library only, no network access.
 import os
 
 ENTRY = (
-    "Tip a street musician two cents on Solana and it lands before the "
+    "Tip a busker two cents on Solana and it lands before the "
     "last note fades, for less than a penny in fees."
 )
 
